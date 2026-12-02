@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="tl">
 <head>
 <meta charset="utf-8">
@@ -24,7 +24,7 @@ body{font-family:Tahoma,'MS Sans Serif',Verdana,system-ui,sans-serif;background-
 .bar{background:linear-gradient(90deg,var(--bar1),var(--bar2));color:#fff;font-weight:700;font-size:14px;padding:3px 6px;text-shadow:0 1px 2px rgba(150,40,90,.55);display:flex;justify-content:space-between;align-items:center}
 .bar.red{background:linear-gradient(90deg,var(--r1),var(--r2))}
 .x{background:var(--win);color:var(--text);text-shadow:none;border:2px solid;border-color:var(--hi) var(--lo) var(--lo) var(--hi);font-size:12px;line-height:1;padding:1px 5px}
-#main{inset:0;margin:auto;height:fit-content;width:min(92vw,360px);overflow:hidden}
+#main{inset:0;margin:auto;height:fit-content;width:min(92vw,360px);z-index:5;overflow:hidden}
 .body{padding:12px 14px 16px;text-align:center}
 .stk{display:block;margin:0 auto;height:min(160px,22vh);width:auto;max-width:80%;object-fit:contain;animation:bob 2.4s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-6px) rotate(-2deg)}}
@@ -41,7 +41,7 @@ button{font-family:inherit;font-weight:700;font-size:15px;color:var(--text);back
 button:active{border-color:var(--lo) var(--hi) var(--hi) var(--lo)}
 #yes{position:relative;z-index:15;outline:2px dashed var(--red);outline-offset:-6px;transition:transform .2s}
 #no{transition:left .2s,top .2s}
-.pop{width:min(70vw,250px);z-index:10;animation:pop .2s ease-out;pointer-events:none}
+.pop{width:min(70vw,250px);z-index:1;animation:pop .2s ease-out;pointer-events:none}
 @keyframes pop{from{transform:scale(.6);opacity:0}}
 .pop .body{font-size:13px;padding:10px;text-align:left;display:flex;gap:8px;align-items:flex-start}
 .ico{font-size:26px;line-height:1}
@@ -126,3 +126,4 @@ yes.addEventListener('click',function(){
 </script>
 </body>
 </html>
+
