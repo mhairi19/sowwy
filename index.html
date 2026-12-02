@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>⚠ sorry.exe</title>
-<meta property="og:title" content="⚠ WARNING: may virus sa laptop mo">
+<meta property="og:title" content="⚠ WARNING: may virus sa phone mo">
 <meta property="og:description" content="Pindutin para ma-remove 🥺">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://YOUR-SITE.vercel.app/og.png">
+<meta property="og:image" content="https://sowwy-two.vercel.app/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -41,7 +41,7 @@ button{font-family:inherit;font-weight:700;font-size:15px;color:#000;background:
 button:active{border-color:#404040 #fff #fff #404040}
 #yes{outline:2px dashed #000;outline-offset:-6px;transition:transform .2s}
 #no{transition:left .2s,top .2s}
-.pop{width:min(70vw,250px);z-index:1;animation:pop .2s ease-out;pointer-events:none}
+.pop{width:min(70vw,250px);z-index:10;animation:pop .2s ease-out;pointer-events:none}
 @keyframes pop{from{transform:scale(.6);opacity:0}}
 .pop .body{font-size:13px;padding:10px;text-align:left;display:flex;gap:8px;align-items:flex-start}
 .ico{font-size:26px;line-height:1}
@@ -70,10 +70,11 @@ button:active{border-color:#404040 #fff #fff #404040}
 </div>
 <script>
 var LOVE="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExOGRuZHZzeXNyOTBibjRqbHV4ZXh4eWFmZGJuMGR6cTVrY3hlcTVqaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/3i4g2nMtIXT9Y0sUUz/giphy.gif",HUG="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3ZkOGJvbnlvcnN2ejl0Y3JtdXE2cmltaDZobzJ3bmI2eTlvZ3VqdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/gdspgdOIV1HxhnxQOH/giphy.gif";
-var Q1=["Patawarin mo na ba ako?","Kawawa naman ako 😞","Sobrang kawawa ako talaga…","Walang kumakausap sa akin","Sige na, please?","Nagmamakaawa na ako 🙏","Isa pang chance?","Hindi ako susuko!","Pwede na ba ngayon?"];
-var P1=["ERROR: Hindi ma-delete ang kawawa ko","Kawawa naman ako, sobrang kawawa ako 😞","WARNING: 1 sad cat detected","Hindi ako makakain, nalulungkot ako","FATAL: Kailangan ng patawad.exe","System32: Pls forgive me 🥺","Virus alert: miss na kita","Memory low: puro ikaw na lang laman","Sobrang kawawa ako, promise"];
+var Q1=["Patawarin mo na ba ako?","Kawawa naman ako 😞","Sobrang kawawa ako talaga…","Walang kumakausap sa akin","Sige na, please?","Nagmamakaawa na ako, baby","Sorry na po please?","Hindi ako susuko!","Pwede ngayon na po agad?"];
+var P1=["ERROR: Hindi ma-delete ang kawawa ko","Kawawa naman ako, sobrang kawawa ako 😞","WARNING: 1 sad mm detected","Hindi ako makakain, nalulungkot ako","FATAL: Sorry na please.exe","System32: Pls forgive me 🥺","Virus alert: miss na kita","Memory low: puro ikaw na lang laman","Sobrang kawawa ako, promise"];
 var Q2=["Love mo pa ba ako?","Sagutin mo na, love mo pa ba ako? 🥺","Aray, ang sakit 💔","Sigurado ka na ba?","Please, love mo pa ba ako?","Sige na, say yes na 😭","Love mo pa rin ako, di ba?"];
 var P2=["ERROR: love.exe not found 💔","Heart.dll has stopped working","WARNING: Broken heart detected","FATAL: Kailangan ng I love you.exe","Virus alert: mahal kita pa rin","Pls say yes 🥺","Memory low: ikaw lang laman nito"];
+var SAD=["stickers/cry.png","https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExODNqOTM1cmg3enM3aTY0dHc0bzU1Y3J3YWRoZGw3aTNhdmdtZW5sZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Lz6971fkGSgCMOOncl/giphy.gif","https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2wxYjdvOWl1b2RmZDNiaXhodnBlMjZ3d2NsczJjNnJqem5nNGE1ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/fhLgA6nJec3Cw/giphy.gif","https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3IzdGRqYjk4bTE0dWV3d2Q5cTE0YzlkeTdlOGRuOWRjMWN5cnRoZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/a9xhxAxaqOfQs/giphy.gif"];
 var stage=1,n=0,popEls=[],yes=document.getElementById('yes'),no=document.getElementById('no'),nl=document.getElementById('nl'),q=document.getElementById('q'),h1=document.getElementById('h1');
 try{var h=decodeURIComponent(location.hash.slice(1));if(h&&/^[\w\- ]{1,20}$/.test(h))document.getElementById('who').textContent=', '+h;}catch(e){}
 function hearts(k){for(var i=0;i<k;i++){var s=document.createElement('div');s.className='heart';s.textContent=['💖','💗','💕','🌸','✨'][i%5];s.style.left=Math.random()*100+'vw';s.style.fontSize=(16+Math.random()*26)+'px';s.style.animationDuration=(3+Math.random()*4)+'s';s.style.animationDelay=(Math.random()*1.5)+'s';document.body.appendChild(s);setTimeout(function(x){x.remove()},9000,s);}}
@@ -99,7 +100,7 @@ function moveNo(){
 }
 function onNo(e){
   if(e&&e.cancelable)e.preventDefault();
-  n++;
+  n++;nl.src=SAD[n%SAD.length];
   var Q=stage===1?Q1:Q2;
   q.textContent=Q[n%Q.length];
   yes.style.transform='scale('+Math.min(1+n*0.06,1.4)+')';
