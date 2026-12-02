@@ -100,7 +100,7 @@ function moveNo(){
 }
 function onNo(e){
   if(e&&e.cancelable)e.preventDefault();
-  n++;nl.src=SAD[n%SAD.length];
+  n++;nl.src=SAD[n%SAD.length];if(stage===2)h1.textContent="ehh sabi mo bati na";
   var Q=stage===1?Q1:Q2;
   q.textContent=Q[n%Q.length];
   yes.style.transform='scale('+Math.min(1+n*0.06,1.4)+')';
@@ -126,4 +126,5 @@ yes.addEventListener('click',function(){
 </script>
 </body>
 </html>
+
 
